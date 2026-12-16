@@ -84,7 +84,6 @@ li { margin-bottom: .35rem; }
 .nav-links li { margin: 0; }
 .nav-links a { color: var(--ink-2); text-decoration: none; font-size: .9rem; padding-block: .6rem; }
 .nav-links a:hover { color: var(--jac); }
-.nav-cv { border: 1px solid var(--line-2); border-radius: 2rem; padding: .45rem .95rem !important; }
 
 /* ---------- 01 hero / encounter ---------- */
 .hero { position: relative; overflow: hidden; background: radial-gradient(ellipse at 78% 39%, #24264b 0%, transparent 57%), linear-gradient(#101226, #15172d); }
@@ -329,7 +328,7 @@ figure { margin: 1rem 0; }
 /* ---------- mobile ---------- */
 @media (max-width: 640px) {
   .wrap { width: calc(100% - 2rem); }
-  .nav-links li:not(:first-child):not(:last-child) { display: none; }
+  .nav-links li:nth-child(2), .nav-links li:nth-child(3) { display: none; }
   .concept { grid-template-columns: 1fr; gap: 1rem; text-align: left; }
   .concept-col:last-child { text-align: left; }
   .concept-col { display: grid; grid-template-columns: 6rem 1fr; align-items: baseline; }
